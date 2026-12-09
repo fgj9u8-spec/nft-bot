@@ -1,0 +1,9 @@
+[project]
+name = "nft-bot"
+version = "0.2.0"
+description = "Личный Telegram-бот для мониторинга Telegram Gifts, collectible usernames и numbers"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
